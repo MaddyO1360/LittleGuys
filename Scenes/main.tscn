@@ -1,3 +1,30 @@
 [gd_scene format=3 uid="uid://bcluy3x60sj73"]
 
+[ext_resource type="Texture2D" uid="uid://cp1w3fjur55le" path="res://orig.png" id="1_bo1nx"]
+[ext_resource type="Script" uid="uid://dpnu7tty33yaw" path="res://Scenes/main.gd" id="1_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://bw034x187n46u" path="res://Scenes/blueGuy.tscn" id="2_8gbba"]
+[ext_resource type="PackedScene" uid="uid://bqtaafcx2n1jx" path="res://Scenes/deployBtn.tscn" id="4_kry3j"]
+
 [node name="main" type="Node2D" unique_id=15236810]
+script = ExtResource("1_jjvhh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1295835314]
+position = Vector2(576, 322)
+scale = Vector2(2, 2)
+texture = ExtResource("1_bo1nx")
+
+[node name="CharacterBody2D" parent="." unique_id=1449935636 instance=ExtResource("2_8gbba")]
+position = Vector2(528, 347)
+
+[node name="Button" parent="." unique_id=1183637111 instance=ExtResource("4_kry3j")]
+offset_left = 702.99994
+offset_top = 496.0
+offset_right = 764.99994
+offset_bottom = 527.0
+
+[node name="Timer" type="Timer" parent="." unique_id=1047100094]
+one_shot = true
+autostart = true
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

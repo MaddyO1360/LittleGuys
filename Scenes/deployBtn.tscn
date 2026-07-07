@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bqtaafcx2n1jx"]
+
+[node name="Button" type="Button" unique_id=1183637111]
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(1.5945944, 1.5357144)
+text = "Deploy"

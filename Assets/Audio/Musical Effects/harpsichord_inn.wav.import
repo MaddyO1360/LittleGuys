@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://wppx43d6k5eb"
+path="res://.godot/imported/harpsichord_inn.wav-ff07297d35aef5d5b3a9bf309525d3ac.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Musical Effects/harpsichord_inn.wav"
+dest_files=["res://.godot/imported/harpsichord_inn.wav-ff07297d35aef5d5b3a9bf309525d3ac.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

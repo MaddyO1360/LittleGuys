@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bsabo2obp2kfx"
+path="res://.godot/imported/steel_drums_mystery.wav-dc5171ba1a4a092f1283bf9b9c32e5ab.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Musical Effects/steel_drums_mystery.wav"
+dest_files=["res://.godot/imported/steel_drums_mystery.wav-dc5171ba1a4a092f1283bf9b9c32e5ab.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

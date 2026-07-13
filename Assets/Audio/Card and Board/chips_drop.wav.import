@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bh8yc7kqmhfgb"
+path="res://.godot/imported/chips_drop.wav-89b7aaca3b515d22863fd03cdbfb5c18.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Card and Board/chips_drop.wav"
+dest_files=["res://.godot/imported/chips_drop.wav-89b7aaca3b515d22863fd03cdbfb5c18.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

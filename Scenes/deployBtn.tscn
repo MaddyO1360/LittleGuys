@@ -1,7 +1,16 @@
 [gd_scene format=3 uid="uid://bqtaafcx2n1jx"]
 
+[ext_resource type="Script" uid="uid://dbi0ok7dxe3h1" path="res://Scenes/deploy_btn.gd" id="1_jk6xp"]
+[ext_resource type="AudioStream" uid="uid://0vu4l315jeiw" path="res://Assets/Audio/UI/pop_3.wav" id="2_qm14i"]
+
 [node name="Button" type="Button" unique_id=1183637111]
 offset_right = 8.0
 offset_bottom = 8.0
 scale = Vector2(1.5945944, 1.5357144)
 text = "Deploy"
+script = ExtResource("1_jk6xp")
+
+[node name="Drop" type="AudioStreamPlayer2D" parent="." unique_id=1514775285]
+stream = ExtResource("2_qm14i")
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]

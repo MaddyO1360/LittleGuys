@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://trro27qf7ib3"
+path="res://.godot/imported/steel_drums_chime_quick.wav-3fc3a8bde3f562e7a9d3b0a50f50bfd8.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Musical Effects/steel_drums_chime_quick.wav"
+dest_files=["res://.godot/imported/steel_drums_chime_quick.wav-3fc3a8bde3f562e7a9d3b0a50f50bfd8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

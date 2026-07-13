@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bujjigskkxivm"
+path="res://.godot/imported/grand_piano_positive_long.wav-0814716a7282a1c1035a4e434d543733.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Musical Effects/grand_piano_positive_long.wav"
+dest_files=["res://.godot/imported/grand_piano_positive_long.wav-0814716a7282a1c1035a4e434d543733.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

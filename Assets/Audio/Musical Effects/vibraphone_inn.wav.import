@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dw2yi5a8s6j1k"
+path="res://.godot/imported/vibraphone_inn.wav-ca4169e133172cb4bbe83ec7beab96fd.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Musical Effects/vibraphone_inn.wav"
+dest_files=["res://.godot/imported/vibraphone_inn.wav-ca4169e133172cb4bbe83ec7beab96fd.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

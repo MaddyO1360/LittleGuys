@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bqtaafcx2n1jx"]
 
-[ext_resource type="Script" uid="uid://dbi0ok7dxe3h1" path="res://Scenes/deploy_btn.gd" id="1_jk6xp"]
+[ext_resource type="Script" uid="uid://dbi0ok7dxe3h1" path="res://deploy_btn.gd" id="1_jk6xp"]
 [ext_resource type="AudioStream" uid="uid://0vu4l315jeiw" path="res://Assets/Audio/UI/pop_3.wav" id="2_qm14i"]
 
 [node name="Button" type="Button" unique_id=1183637111]

@@ -1,15 +1,49 @@
 [gd_scene format=3 uid="uid://dy2dtbeftg5h5"]
 
-[ext_resource type="Texture2D" uid="uid://dsgh58r4ndk6l" path="res://Assets/enemy.png" id="1_hghv2"]
+[ext_resource type="Texture2D" uid="uid://bni1i6dv4snh" path="res://Assets/Brainless Sprite Sheets/antsdie.png" id="1_hghv2"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1f0kj"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_1f0kj"]
+atlas = ExtResource("1_hghv2")
+region = Rect2(0, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afpow"]
+atlas = ExtResource("1_hghv2")
+region = Rect2(2048, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_287tu"]
+atlas = ExtResource("1_hghv2")
+region = Rect2(4096, 0, 2048, 2048)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0830c"]
+animations = [{
+"frames": [{
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_1f0kj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afpow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_287tu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ghaa6"]
+radius = 20.900864
+height = 99.29204
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=796981677]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1486560296]
-scale = Vector2(3, 3)
-texture = ExtResource("1_hghv2")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1213888837]
+scale = Vector2(0.175, 0.175)
+sprite_frames = SubResource("SpriteFrames_0830c")
+frame_progress = 0.8306209
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284161296]
-scale = Vector2(3, 3)
-shape = SubResource("RectangleShape2D_1f0kj")
+position = Vector2(-4.999999, -11.999998)
+rotation = 1.6038575
+scale = Vector2(2.8411448, 3.1626577)
+shape = SubResource("CapsuleShape2D_ghaa6")

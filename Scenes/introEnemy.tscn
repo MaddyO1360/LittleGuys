@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://duj58qm8dpgpo"]
+
+[ext_resource type="Script" uid="uid://53is51gr21kg" path="res://Scripts/player.gd" id="1_0b3m7"]
+[ext_resource type="AudioStream" uid="uid://sden316v4g2s" path="res://Assets/Audio/Combat and Gore/punch.wav" id="2_frpg3"]
+[ext_resource type="Texture2D" uid="uid://btgk36ptlb6ql" path="res://Assets/Brainless Sprite Sheets/intro.png" id="3_ful6m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0esq2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17egi"]
+atlas = ExtResource("3_ful6m")
+region = Rect2(0, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b71r5"]
+atlas = ExtResource("3_ful6m")
+region = Rect2(0, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aey0t"]
+atlas = ExtResource("3_ful6m")
+region = Rect2(2048, 0, 2048, 2048)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eumlp"]
+atlas = ExtResource("3_ful6m")
+region = Rect2(4096, 0, 2048, 2048)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_swr24"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17egi")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b71r5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aey0t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eumlp")
+}],
+"loop": true,
+"name": &"die",
+"speed": 5.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1449935636]
+script = ExtResource("1_0b3m7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1720058869]
+scale = Vector2(-5.339939, -5.000001)
+shape = SubResource("CircleShape2D_0esq2")
+
+[node name="attackSound" type="AudioStreamPlayer2D" parent="." unique_id=386273072]
+stream = ExtResource("2_frpg3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1501276237]
+scale = Vector2(0.175, 0.175)
+sprite_frames = SubResource("SpriteFrames_swr24")
+animation = &"die"
+frame_progress = 0.7819242

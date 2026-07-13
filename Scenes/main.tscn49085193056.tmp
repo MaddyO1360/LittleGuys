@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bcluy3x60sj73"]
+
+[ext_resource type="Texture2D" uid="uid://cp1w3fjur55le" path="res://Assets/orig.png" id="1_bo1nx"]
+[ext_resource type="Script" uid="uid://dpnu7tty33yaw" path="res://Scripts/main.gd" id="1_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://b744j4oru3io" path="res://Scenes/lg.tscn" id="4_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://bqtaafcx2n1jx" path="res://Scenes/deployBtn.tscn" id="4_kry3j"]
+
+[node name="main" type="Node2D" unique_id=15236810]
+script = ExtResource("1_jjvhh")
+
+[node name="bkgrnd" type="Sprite2D" parent="." unique_id=1295835314]
+position = Vector2(576, 322)
+scale = Vector2(2, 2)
+texture = ExtResource("1_bo1nx")
+
+[node name="DeployButton" parent="." unique_id=1183637111 instance=ExtResource("4_kry3j")]
+offset_left = 702.99994
+offset_top = 496.0
+offset_right = 764.99994
+offset_bottom = 527.0
+
+[node name="Timer" type="Timer" parent="." unique_id=1047100094]
+one_shot = true
+autostart = true
+
+[node name="bkgrndMusic" type="AudioListener2D" parent="." unique_id=1023045126]
+
+[node name="Sprite2D" parent="." unique_id=62333579 instance=ExtResource("4_jjvhh")]
+position = Vector2(215.99988, 111.99997)
+
+[connection signal="button_down" from="DeployButton" to="." method="_on_button_button_down"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
